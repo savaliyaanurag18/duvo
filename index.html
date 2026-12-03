@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="Record front and rear cameras together with Duvo. Explore picture-in-picture, split-screen layouts, reaction videos and built-in video editing.">
+  <meta property="og:site_name" content="Duvo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Duvo Dual Camera Recorder for Vlogs &amp; Reactions">
+  <meta property="og:description" content="Front and rear cameras, reaction videos and editing tools in one mobile studio.">
+  <link rel="icon" href="assets/duvo.png" type="image/png">
+  <link rel="preload" href="assets/PlusJakartaSans-700.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <title>Duvo Dual Camera Recorder for Vlogs &amp; Reactions</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap top">
+      <a class="brand" href="#" aria-label="Duvo home"><img src="assets/duvo.png" width="32" height="32" alt="">duvo</a>
+      <nav aria-label="Main navigation"><a href="#studio">Layouts</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
+      <a class="button header-cta" href="#studio">Try demo</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> DUAL CAMERA STUDIO</p>
+        <h1 id="hero-title">Film it from <em>both sides.</em></h1>
+        <p class="intro">Capture what’s in front of you and your reaction to it, together in one video. Then make the cut your own.</p>
+        <div class="actions">
+          <a class="button primary" href="#studio">Try the layout demo</a>
+          <a class="text-link" href="#features">See what Duvo can do</a>
+        </div>
+      </div>
+
+      <figure class="hero-visual">
+        <div class="hero-lens">
+          <img class="hero-rear" src="assets/temple.jpg" width="666" height="1000" fetchpriority="high" alt="A red temple framed by trees and rooftops">
+  
+          <div class="hero-inset">
+            <img src="assets/selfie.jpg" width="562" height="1000" alt="A woman smiling in the selfie camera">
+            <span>Front camera</span>
+          </div>
+          <span class="rear-label">Rear camera</span>
+        </div>
+        <figcaption><span class="layout-symbol pip" aria-hidden="true"></span> Two camera views in one frame</figcaption>
+      </figure>
+    </section>
+
+    <section class="studio" id="studio" aria-labelledby="studio-title">
+      <div class="wrap studio-inner">
+        <div class="section-head">
+          <p class="eyebrow">LAYOUT STUDIO</p>
+          <h2 id="studio-title">Compose the shot.</h2>
+          <p>Switch layouts or swap the views to see how your footage fits together.</p>
+        </div>
+        <div class="studio-grid">
+          <figure class="layout-stage" data-active="pip" data-swapped="false">
+            <div class="layout-frame">
+              <img class="rear" src="assets/street.jpg" width="666" height="1000" loading="lazy" alt="Rear camera view down a city street">
+              <img class="front" src="assets/selfie.jpg" width="562" height="1000" loading="lazy" alt="Front camera selfie view">
+            </div>
+            <figcaption><span id="layout-caption" aria-live="polite">Picture-in-picture · Rear view leads</span><button type="button" class="swap" aria-pressed="false">Swap cameras</button></figcaption>
+          </figure>
+          <div class="layout-list" role="group" aria-label="Camera layouts">
+            <button type="button" data-layout="pip" aria-pressed="true"><span class="layout-symbol pip" aria-hidden="true"></span><span><strong>Picture-in-picture</strong><small>Keep your reaction in the corner.</small></span></button>
+            <button type="button" data-layout="bubble" aria-pressed="false"><span class="layout-symbol bubble" aria-hidden="true"></span><span><strong>Bubble</strong><small>Give the second view a round frame.</small></span></button>
+            <button type="button" data-layout="stack" aria-pressed="false"><span class="layout-symbol stack" aria-hidden="true"></span><span><strong>Top and bottom</strong><small>Stack the views in one frame.</small></span></button>
+            <button type="button" data-layout="split" aria-pressed="false"><span class="layout-symbol split" aria-hidden="true"></span><span><strong>Side by side</strong><small>Give both perspectives equal space.</small></span></button>
+            <button type="button" data-layout="single" aria-pressed="false"><span class="layout-symbol single" aria-hidden="true"></span><span><strong>Single camera</strong><small>Put one view in the spotlight.</small></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features wrap" id="features" aria-labelledby="features-title">
+      <div class="section-head"><p class="eyebrow">INSIDE DUVO</p><h2 id="features-title">From take to cut.</h2></div>
+      <div class="feature-grid">
+        <article class="feature feature-reaction">
+          <div class="feature-copy"><h3>Put yourself in the reaction.</h3><p>Import a video and record your face alongside it. Choose an inset, a split view, or a background cutout.</p></div>
+          <div class="device reaction-device"><img src="assets/reaction-shot.jpg" width="353" height="689" loading="lazy" alt="Duvo’s reaction recorder showing a source clip and a selfie inset"></div>
+        </article>
+        <article class="feature feature-edit">
+          <div class="feature-copy"><h3>Make the edit yours.</h3><p>Trim, change speed, and add music, text or filters. Combine two clips in a single layout.</p></div>
+          <div class="edit-visual" aria-hidden="true"><div class="edit-track"><i></i><i></i><i></i><i></i><i></i></div><div class="edit-audio"></div><div class="playhead"></div></div>
+        </article>
+        <article class="feature feature-script">
+          <div class="feature-copy"><h3>Keep your script in sight.</h3><p>Follow the built-in teleprompter while recording at your own pace.</p></div>
+          <div class="device script-device"><img src="assets/prompter-shot.jpg" width="426" height="689" loading="lazy" alt="Duvo’s teleprompter over a live camera preview"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq wrap" id="faq" aria-labelledby="faq-title">
+      <div class="section-head"><p class="eyebrow">BEFORE YOU FILM</p><h2 id="faq-title">Good to know.</h2></div>
+      <div class="questions">
+        <details><summary>Can my phone use both cameras at once?</summary><p>Simultaneous capture depends on your device. Duvo checks for a compatible camera pair and can use single-camera capture when a dual session is unavailable.</p></details>
+        <details><summary>Can I film in 1080p?</summary><p>Duvo offers 720p and 1080p video settings. Camera availability and supported capture modes depend on your device.</p></details>
+        <details><summary>Can I bring in videos I already have?</summary><p>Yes. Import your clips to edit one video, combine two, or use a clip as the source for a reaction.</p></details>
+        <details><summary>How do I save and share a video?</summary><p>Find your finished clips in Duvo’s Library. Open a clip to save a copy to your device gallery or open the system share sheet.</p></details>
+      </div>
+    </section>
+
+    <section class="availability wrap" id="download" aria-labelledby="download-title">
+      <img src="assets/duvo.png" width="60" height="60" loading="lazy" alt="">
+      <div><h2 id="download-title">App availability</h2><p>A public download link is currently unavailable.</p></div>
+      <a class="text-link" href="#studio">Try the layout demo</a>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <a class="brand" href="#" aria-label="Duvo home"><img src="assets/duvo.png" width="27" height="27" alt="">duvo</a>
+    <div><a href="privacy_policy.html">Privacy Policy</a><a href="terms_of_service.html">Terms of Service</a><a href="support.html">Support</a></div>
+  </footer>
+</body>
+</html>
